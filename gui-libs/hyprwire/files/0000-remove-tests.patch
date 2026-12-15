@@ -2,7 +2,7 @@
 +++ b/CMakeLists.txt
 @@ -13,1 +13,0 @@
 -include(CTest)
-@@ -87,1 +87,0 @@
+@@ -91,1 +91,0 @@
 -  set(outdir "${CMAKE_SOURCE_DIR}/tests/generated")
 @@ -112,63 +112,0 @@
 -if(BUILD_TESTING)
@@ -51,7 +51,7 @@
 -
 -  target_compile_options(hyprwire_tests PRIVATE --coverage -fsanitize=address)
 -  target_link_options(hyprwire_tests PRIVATE --coverage)
--  
+-
 -  target_include_directories(
 -    hyprwire_tests
 -    PUBLIC "./include"
